@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BridgePod 개인정보처리방침 / Privacy Policy</title>
+<title>DuoPod 개인정보처리방침 / Privacy Policy</title>
 <style>
   body { font-family: -apple-system, "Noto Sans KR", sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; line-height: 1.7; color: #222; background: #fff; }
   h1 { font-size: 1.5em; } h2 { font-size: 1.15em; margin-top: 2em; }
@@ -13,77 +13,105 @@
 </head>
 <body>
 
-<h1>브릿지팟(BridgePod) 개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 11월 25일</p>
+<h1>듀오팟(DuoPod) 개인정보처리방침</h1>
+<p class="muted">시행일: 2026년 12월 2일</p>
 
-<p>브릿지팟(이하 "앱")은 사용자의 개인정보를 <strong>수집하지 않으며, 어떤 정보도 외부로 전송하지 않습니다.</strong>
+<p>듀오팟(이하 "앱")은 사용자의 개인정보를 <strong>수집하지 않으며, 어떤 정보도 외부로 전송하지 않습니다.</strong>
 앱에는 인터넷 접근 권한 자체가 없어서, 기술적으로도 기기 밖으로 데이터를 보낼 수 없습니다.</p>
 
 <h2>1. 처리하는 정보</h2>
 <p>앱은 기능을 위해 다음 정보를 <strong>사용자의 기기 안에서만</strong> 처리하고 저장합니다.</p>
 <ul>
-  <li>사용자가 등록한 에어팟의 블루투스 주소와 이름</li>
-  <li>에어팟의 배터리 잔량, 충전 상태, 착용 상태 (마지막으로 확인한 값)</li>
-  <li>앱 설정 (팝업 사용 여부, 배터리 부족 알림 기준 등)</li>
+  <li>사용자가 등록한 에어팟의 블루투스 주소, 이름, 모델</li>
+  <li>에어팟의 배터리 잔량, 충전 상태, 착용 상태</li>
+  <li>사용 기록: 날짜별 들은 시간, 하루 동안의 배터리 변화, 충전한 횟수와 방식</li>
+  <li>배터리 상태 계산값: 유닛별 평균 소모 속도, 한 번 충전으로 쓸 수 있는 시간과 그 변화</li>
+  <li>앱 설정: 연결 팝업, 배터리 부족 알림 기준, 자동 일시정지, 화면 테마, 위젯 모양</li>
+  <li>PRO 무료 체험을 시작한 날짜와 PRO 이용 여부</li>
+  <li>연결 문제를 확인하기 위한 최근 연결 기록 (연결을 시도한 시각과 결과)</li>
 </ul>
-<p>이 정보는 앱 개발자를 포함한 누구에게도 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.</p>
+<p>에어팟의 일련번호는 저장하지 않습니다. 위 정보는 앱 개발자를 포함한 누구에게도 전송되지 않습니다.</p>
 
-<h2>2. 사용하는 권한</h2>
+<h2>2. 보관과 삭제</h2>
+<p>정보는 앱을 쓰는 동안 기기 안에만 보관됩니다. 앱을 삭제하거나, 기기의 설정 &gt; 애플리케이션 &gt; 듀오팟 &gt; 저장공간에서 데이터를 지우면 모두 삭제됩니다.
+등록한 에어팟은 앱의 설정에서 하나씩 지울 수 있습니다.</p>
+
+<h2>3. 사용하는 권한</h2>
 <ul>
-  <li><strong>근처 기기 (블루투스 연결):</strong> 등록한 에어팟과 연결해 배터리 정보를 읽기 위해 사용합니다.</li>
-  <li><strong>알림:</strong> 배터리 상태를 알림으로 보여주고, 배터리 부족을 알려주기 위해 사용합니다.</li>
+  <li><strong>근처 기기 (블루투스 연결):</strong> 등록한 에어팟과 연결해 배터리 정보를 읽고, 소음 제어 모드를 바꾸기 위해 사용합니다.</li>
+  <li><strong>알림:</strong> 배터리 상태를 알림으로 보여주고, 배터리 부족과 연결 문제를 알려주기 위해 사용합니다.</li>
   <li><strong>다른 앱 위에 표시:</strong> 에어팟이 연결될 때 배터리 팝업을 띄우기 위해 사용합니다.</li>
+  <li><strong>연결된 기기 (동반 기기):</strong> 등록한 에어팟이 연결될 때에만 앱이 스스로 켜지도록 하기 위해 사용합니다. 에어팟을 쓰지 않는 동안에는 앱이 동작하지 않습니다.</li>
   <li><strong>포그라운드 서비스 (연결된 기기):</strong> 에어팟이 연결되어 있는 동안에만 배터리 정보를 계속 받아오기 위해 사용합니다.</li>
 </ul>
-<p>앱은 위치 정보, 연락처, 사진, 계정 정보 등에 접근하지 않습니다.</p>
+<p>자동 일시정지 기능은 에어팟을 귀에서 뺐을 때 기기에서 재생 중인 소리를 멈추거나 다시 재생할 뿐, 무엇을 듣는지는 확인하거나 저장하지 않습니다.</p>
+<p>앱은 위치 정보, 연락처, 사진, 마이크, 계정 정보에 접근하지 않습니다.</p>
 
-<h2>3. 제3자 제공 및 광고</h2>
+<h2>4. 유료 기능(PRO) 결제</h2>
+<p>PRO 구매는 Google Play 결제를 통해 이루어집니다. 결제 수단과 결제 내역은 Google이 처리하며, 앱은 카드 번호 같은 결제 정보를 받거나 저장하지 않습니다.
+앱은 PRO를 구매했는지 여부만 확인합니다. Google의 정보 처리는 Google 개인정보처리방침을 따릅니다.</p>
+
+<h2>5. 제3자 제공 및 광고</h2>
 <p>앱은 정보를 제3자에게 제공하지 않으며, 광고나 분석(애널리틱스) 도구를 포함하지 않습니다.</p>
 
-<h2>4. 아동의 개인정보</h2>
+<h2>6. 아동의 개인정보</h2>
 <p>앱은 어떤 사용자로부터도 개인정보를 수집하지 않으므로, 아동의 개인정보도 수집하지 않습니다.</p>
 
-<h2>5. 변경 및 문의</h2>
-<p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의: <a href="mailto:90tskim@gmail.com">90tskim@gmail.com</a></p>
+<h2>7. 변경 및 문의</h2>
+<p>이 방침이 바뀌면 이 페이지에 게시합니다. 문의: 90tskim@gmail.com</p>
 
-<p class="muted">Apple, AirPods는 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다. 브릿지팟은 Apple Inc.와 제휴하거나 Apple Inc.의 승인을 받은 앱이 아닙니다.</p>
+<p class="muted">Apple, AirPods는 미국 및 기타 국가에 등록된 Apple Inc.의 상표입니다. 듀오팟은 Apple Inc.와 제휴하거나 Apple Inc.의 승인을 받은 앱이 아닙니다.</p>
 
 <hr>
 
-<h1>BridgePod Privacy Policy</h1>
-<p class="muted">Effective: November 25, 2026</p>
+<h1>DuoPod Privacy Policy</h1>
+<p class="muted">Effective: December 2, 2026</p>
 
-<p>BridgePod (the "App") <strong>does not collect any personal data and does not send any information off your device.</strong>
+<p>DuoPod (the "App") <strong>does not collect any personal data and does not send any information off your device.</strong>
 The App does not even request internet access, so it is technically unable to transmit data.</p>
 
 <h2>1. Information processed</h2>
 <p>To work, the App processes and stores the following <strong>only on your device</strong>:</p>
 <ul>
-  <li>The Bluetooth address and name of the AirPods you register</li>
-  <li>Battery level, charging state and in-ear state of your AirPods (last known values)</li>
-  <li>App settings (popup on/off, low-battery alert threshold, etc.)</li>
+  <li>The Bluetooth address, name and model of the AirPods you register</li>
+  <li>Battery level, charging state and in-ear state of your AirPods</li>
+  <li>Usage history: listening time per day, battery level through the day, and how often and how fully you charge</li>
+  <li>Battery condition figures: average drain rate per earbud, listening time per charge and how it changes over time</li>
+  <li>App settings: connection popup, low-battery alert threshold, automatic pause, theme, widget appearance</li>
+  <li>The date your free PRO trial started and whether PRO is active</li>
+  <li>A short recent connection log used to diagnose connection problems (when a connection was tried and its result)</li>
 </ul>
-<p>This information is never sent to anyone, including the developer, and is deleted when you uninstall the App.</p>
+<p>The serial numbers of your AirPods are not stored. None of this information is sent to anyone, including the developer.</p>
 
-<h2>2. Permissions</h2>
+<h2>2. Retention and deletion</h2>
+<p>The information stays on your device for as long as you use the App. It is all deleted when you uninstall the App or clear its data in your device's Settings &gt; Apps &gt; DuoPod &gt; Storage.
+Registered AirPods can be removed one by one in the App's settings.</p>
+
+<h2>3. Permissions</h2>
 <ul>
-  <li><strong>Nearby devices (Bluetooth connect):</strong> to connect to your registered AirPods and read battery information.</li>
-  <li><strong>Notifications:</strong> to show battery status and low-battery alerts.</li>
+  <li><strong>Nearby devices (Bluetooth connect):</strong> to connect to your registered AirPods, read their battery information and change the noise control mode.</li>
+  <li><strong>Notifications:</strong> to show battery status and to alert you when the battery is low or the connection has a problem.</li>
   <li><strong>Display over other apps:</strong> to show the battery popup when your AirPods connect.</li>
-  <li><strong>Foreground service (connected device):</strong> to keep receiving battery updates only while your AirPods are connected.</li>
+  <li><strong>Connected devices (companion device):</strong> so the App starts by itself only when your registered AirPods connect. The App does not run while you are not using your AirPods.</li>
+  <li><strong>Foreground service (connected device):</strong> to keep receiving battery information only while your AirPods are connected.</li>
 </ul>
-<p>The App does not access your location, contacts, photos or account information.</p>
+<p>Automatic pause only pauses or resumes whatever is playing on your device when you take an earbud out; the App does not check or store what you listen to.</p>
+<p>The App does not access your location, contacts, photos, microphone or account information.</p>
 
-<h2>3. Third parties and advertising</h2>
-<p>The App shares no data with third parties and contains no advertising or analytics SDKs.</p>
+<h2>4. Paid feature (PRO)</h2>
+<p>PRO is purchased through Google Play billing. Your payment method and purchase records are handled by Google; the App never receives or stores payment details such as card numbers.
+The App only checks whether PRO has been purchased. Google's handling of your information is covered by the Google Privacy Policy.</p>
 
-<h2>4. Children</h2>
-<p>The App collects no personal data from anyone, including children.</p>
+<h2>5. Third parties and advertising</h2>
+<p>The App does not share information with third parties and contains no advertising or analytics tools.</p>
 
-<h2>5. Changes and contact</h2>
-<p>Changes to this policy will be posted on this page. Contact: <a href="mailto:90tskim@gmail.com">90tskim@gmail.com</a></p>
+<h2>6. Children's privacy</h2>
+<p>Because the App does not collect personal data from any user, it does not collect personal data from children.</p>
 
-<p class="muted">Apple and AirPods are trademarks of Apple Inc., registered in the U.S. and other countries. BridgePod is not affiliated with or endorsed by Apple Inc.</p>
+<h2>7. Changes and contact</h2>
+<p>Changes to this policy will be posted on this page. Contact: 90tskim@gmail.com</p>
+
+<p class="muted">Apple and AirPods are trademarks of Apple Inc., registered in the U.S. and other countries. DuoPod is not affiliated with or endorsed by Apple Inc.</p>
 
 </body>
 </html>
